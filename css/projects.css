@@ -20,6 +20,7 @@
   padding: 20px;
   border-radius: 10px;
   transition: transform 0.3s ease;
+  background-color: var(--card-color);
 }
 
 .card:hover {
