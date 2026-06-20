@@ -1,0 +1,25 @@
+.contact-section {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 10px;
+}
+
+.error {
+  color: red;
+  font-size: 14px;
+}
+
+#successMessage {
+  margin-top: 20px;
+  font-size: 18px;
+}
