@@ -1,0 +1,44 @@
+:root {
+  --bg: #ffffff;
+  --text: #222222;
+  --primary: #2563eb;
+}
+
+.dark {
+  --bg: #121212;
+  --text: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+}
