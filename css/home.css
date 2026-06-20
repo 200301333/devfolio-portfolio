@@ -1,0 +1,68 @@
+.hero {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  text-decoration: none;
+  background-color: #2563eb;
+  color: white;
+  border-radius: 5px;
+}
+
+
+.about {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  padding: 30px 20px;
+}
+
+.about img {
+  border-radius: 50%;
+}
+
+.skills {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.skill-tags {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.skill-tags span {
+  background: #2563eb;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 20px;
+}
+html {
+  scroll-behavior: smooth;
+}
+
+@media (max-width: 768px) {
+  .about {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+}

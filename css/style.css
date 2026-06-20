@@ -28,7 +28,11 @@
 }
 
 body {
-  background-color: var(--bg-color);
+  
+  background-color: lightblue;
+
+  
+
   color: var(--text-color);
   font-family: Arial, sans-serif;
 }
@@ -37,7 +41,14 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 20px;
+  padding: 20px 40px;
+}
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.card:hover {
+  transform: translateY(-5px);
 }
 
 .nav-links {
